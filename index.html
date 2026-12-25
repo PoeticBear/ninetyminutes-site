@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ninety Minutes — 3D Stadium Clock | 90分钟</title>
+  <meta name="description" content="Ninety Minutes (90分钟) — 99 iconic European 3D football stadium clocks with live local weather and lighting.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080d1a;
+      --card: rgba(255,255,255,0.055);
+      --border: rgba(255,255,255,0.11);
+      --text: #f4f6fb;
+      --muted: #a6b0c3;
+      --gold: #f5c451;
+      --gold-soft: rgba(245,196,81,0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: radial-gradient(circle at 20% 0%, #152548 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 36px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
+    .badge {
+      width: 40px; height: 40px; border-radius: 11px;
+      background: linear-gradient(135deg, #ffd97d, #d89b28);
+      color: #131109; font-weight: 800; font-size: 16px;
+      display: grid; place-items: center;
+    }
+    .brand-title { font-weight: 700; font-size: 18px; letter-spacing: -0.01em; }
+    nav { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    nav a:hover, nav a.active { color: var(--gold); }
+    .lang-btn {
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer;
+    }
+    .hero {
+      background: var(--card); border: 1px solid var(--border); border-radius: 24px;
+      padding: 32px 26px; margin-bottom: 22px;
+    }
+    h1 { margin: 0 0 10px; font-size: 30px; line-height: 1.25; }
+    .lead { margin: 0 0 22px; color: var(--muted); font-size: 16px; }
+    .links { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 18px; border-radius: 999px; text-decoration: none;
+      font-weight: 600; font-size: 14px;
+    }
+    .btn-primary { background: linear-gradient(135deg, #ffde82, var(--gold)); color: #161106; }
+    .btn-secondary { background: var(--card); border: 1px solid var(--border); color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 18px 20px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 16px; color: var(--gold); }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: var(--muted); }
+    [data-lang="zh"] { display: none; }
+    html[lang="zh-CN"] [data-lang="en"] { display: none; }
+    html[lang="zh-CN"] [data-lang="zh"] { display: block; }
+    html[lang="zh-CN"] span[data-lang="zh"], html[lang="zh-CN"] a[data-lang="zh"] { display: inline; }
+    html[lang="zh-CN"] span[data-lang="en"], html[lang="zh-CN"] a[data-lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">
+        <span class="badge">90'</span>
+        <span class="brand-title">
+          <span data-lang="en">Ninety Minutes</span>
+          <span data-lang="zh">90分钟 · 球场时钟</span>
+        </span>
+      </a>
+      <nav>
+        <a class="active" href="./"><span data-lang="en">Overview</span><span data-lang="zh">简介</span></a>
+        <a href="./support.html"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a>
+        <a href="./privacy.html"><span data-lang="en">Privacy Policy</span><span data-lang="zh">隐私政策</span></a>
+        <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1 data-lang="en">99 European 3D Football Stadium Clocks</h1>
+      <h1 data-lang="zh">欧洲 99 座 3D 传奇球场实时天气时钟</h1>
+      <p class="lead" data-lang="en">
+        Turn iconic grounds from the Premier League, La Liga, Serie A, Bundesliga, Ligue 1, and more into a living 3D desktop clock with real-time local weather, day-to-night lighting, and classic goal replays.
+      </p>
+      <p class="lead" data-lang="zh">
+        将英超、西甲、意甲、德甲、法甲等欧洲九大联赛 99 座传奇主场化作屏幕上的 3D 艺术时钟，同步每座球场所在城市的实时天气、昼夜光影与经典进球回放。
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="./support.html">
+          <span data-lang="en">Support &amp; FAQ</span>
+          <span data-lang="zh">帮助与技术支持</span>
+        </a>
+        <a class="btn btn-secondary" href="./privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="zh">查看隐私政策</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2 data-lang="en">99 Iconic 3D Stadiums</h2>
+        <h2 data-lang="zh">99 座欧洲 3D 球场</h2>
+        <p data-lang="en">Choose 1 home club and 2 followed clubs free forever, or unlock all 99 stadiums and future additions with Pro.</p>
+        <p data-lang="zh">首次启动即可免费任选 1 座主队 + 2 座关注球队球场永久使用，订阅 Pro 可解锁全部 99 座及后续新增球场。</p>
+      </div>
+      <div class="card">
+        <h2 data-lang="en">Live Local Weather</h2>
+        <h2 data-lang="zh">实时当地天气光影</h2>
+        <p data-lang="en">Real-time sunrise, sunset, rain, fog, snow, and stadium floodlights synced to each stadium's local coordinates.</p>
+        <p data-lang="zh">自动同步球场所在地的实时日出日落、晴雨雾雪与夜间灯光氛围，无需任何定位权限。</p>
+      </div>
+      <div class="card">
+        <h2 data-lang="en">Privacy First</h2>
+        <h2 data-lang="zh">隐私优先设计</h2>
+        <p data-lang="en">No account registration, no ads, and no tracking. Preferences stay locally on your device.</p>
+        <p data-lang="zh">无需注册登录、无广告追踪，所有球队与视角偏好仅保存在本地设备中。</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 yi lin · Ninety Minutes</span>
+      <span>
+        <a href="./privacy.html">Privacy Policy</a> ·
+        <a href="./support.html">Support</a> ·
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms (EULA)</a>
+      </span>
+    </footer>
+  </div>
+  <script>
+    const html = document.documentElement;
+    const saved = localStorage.getItem('nm_lang');
+    const prefersZh = (saved ? saved === 'zh' : (navigator.language || '').toLowerCase().startsWith('zh'));
+    if (prefersZh) html.lang = 'zh-CN';
+    document.getElementById('langToggle').onclick = () => {
+      const nextZh = html.lang !== 'zh-CN';
+      html.lang = nextZh ? 'zh-CN' : 'en';
+      localStorage.setItem('nm_lang', nextZh ? 'zh' : 'en');
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Support — Ninety Minutes | 90分钟技术支持</title>
+  <meta name="description" content="Support and FAQ for Ninety Minutes (90分钟 - 球场时钟) iOS App.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080d1a;
+      --card: rgba(255,255,255,0.055);
+      --border: rgba(255,255,255,0.11);
+      --text: #f4f6fb;
+      --muted: #a6b0c3;
+      --gold: #f5c451;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: radial-gradient(circle at 20% 0%, #152548 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); font-weight: 700; font-size: 18px; }
+    .badge {
+      width: 40px; height: 40px; border-radius: 11px;
+      background: linear-gradient(135deg, #ffd97d, #d89b28);
+      color: #131109; font-weight: 800; font-size: 16px;
+      display: grid; place-items: center;
+    }
+    nav { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    nav a:hover, nav a.active { color: var(--gold); }
+    .lang-btn {
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      border-radius: 999px; padding: 5px 12px; font-size: 13px; cursor: pointer;
+    }
+    section {
+      background: var(--card); border: 1px solid var(--border); border-radius: 22px;
+      padding: 28px 26px; margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; }
+    h2 { margin: 22px 0 8px; font-size: 17px; color: var(--gold); }
+    p { margin: 0 0 12px; color: #d9dfeb; font-size: 15px; }
+    a { color: var(--gold); }
+    .contact-box {
+      margin-top: 18px; padding: 16px 18px; border-radius: 14px;
+      background: rgba(245,196,81,0.09); border: 1px solid rgba(245,196,81,0.28);
+    }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: var(--muted); }
+    [data-lang="zh"] { display: none; }
+    html[lang="zh-CN"] [data-lang="en"] { display: none; }
+    html[lang="zh-CN"] [data-lang="zh"] { display: block; }
+    html[lang="zh-CN"] span[data-lang="zh"] { display: inline; }
+    html[lang="zh-CN"] span[data-lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">
+        <span class="badge">90'</span>
+        <span>
+          <span data-lang="en">Ninety Minutes</span>
+          <span data-lang="zh">90分钟 · 球场时钟</span>
+        </span>
+      </a>
+      <nav>
+        <a href="./"><span data-lang="en">Overview</span><span data-lang="zh">简介</span></a>
+        <a class="active" href="./support.html"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a>
+        <a href="./privacy.html"><span data-lang="en">Privacy Policy</span><span data-lang="zh">隐私政策</span></a>
+        <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
+      </nav>
+    </header>
+
+    <section data-lang="en">
+      <h1>Support &amp; FAQ</h1>
+      <p>Need help with Ninety Minutes? Find quick answers below or reach out directly by email.</p>
+
+      <h2>How do I switch or rotate stadiums?</h2>
+      <p>Drag horizontally on any unlocked 3D stadium to rotate 360°, double-tap to reset the camera angle, use the bottom quick-switch bar for your 3 free clubs, or tap the bottom-right football button to explore randomly across all 99 European grounds.</p>
+
+      <h2>How do I restore my Pro subscription or Lifetime purchase?</h2>
+      <p>Open the Pro upgrade screen from any locked stadium and tap <strong>Restore Purchases</strong> at the bottom while signed into the same Apple Account used for the original purchase.</p>
+
+      <h2>How do I manage or cancel a subscription?</h2>
+      <p>Open iOS <strong>Settings &gt; Apple Account &gt; Subscriptions</strong>, select <strong>Ninety Minutes</strong>, and modify or cancel your plan anytime.</p>
+
+      <h2>Why does a newly opened stadium briefly show "Loading…"?</h2>
+      <p>To keep the app lightweight, 3D stadium models are downloaded on demand via Apple's CDN the first time you open them and cached locally for fast future switching.</p>
+
+      <div class="contact-box">
+        <strong>Contact Support</strong><br>
+        Email: <a href="mailto:173837480@qq.com">173837480@qq.com</a><br>
+        We typically reply within 1–2 business days.
+      </div>
+    </section>
+
+    <section data-lang="zh">
+      <h1>帮助与技术支持</h1>
+      <p>在使用《90分钟 - 球场时钟》时遇到任何问题或有新球场建议，可先查看以下常见问题，或直接邮件联系我们。</p>
+
+      <h2>如何切换或旋转 3D 球场？</h2>
+      <p>在已解锁的球场画面上左右滑动即可 360° 旋转视角，双击球场可恢复默认视角；通过底部快捷栏可一键切换你的 3 座免费球场，点击右下角足球图标可随机探索全部 99 座欧洲球场。</p>
+
+      <h2>换机或重装后如何恢复 Pro 订阅 / 终身买断？</h2>
+      <p>请确保手机登录了购买时使用的同一 Apple 账户，在任意未解锁球场打开升级页面后，点击底部的 <strong>「恢复购买」</strong> 即可同步权益。</p>
+
+      <h2>如何管理或取消自动续期订阅？</h2>
+      <p>打开 iPhone 系统 <strong>设置 → Apple 账户 → 订阅</strong>，找到 <strong>90分钟 - 球场时钟</strong>，随时可切换方案或取消自动续订。</p>
+
+      <h2>首次切到某座新球场时为何需要短暂加载？</h2>
+      <p>为大幅减小安装包体积，除默认酋长球场外，其余球场 3D 模型会在首次访问时通过 Apple 官方按需资源（ODR）自动下载并缓存在本地，后续切换将即时打开。</p>
+
+      <div class="contact-box">
+        <strong>联系技术支持</strong><br>
+        邮箱：<a href="mailto:173837480@qq.com">173837480@qq.com</a><br>
+        我们通常会在 1–2 个工作日内回复。
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 yi lin · Ninety Minutes</span>
+      <span><a href="./">Overview</a> · <a href="./privacy.html">Privacy Policy</a></span>
+    </footer>
+  </div>
+  <script>
+    const html = document.documentElement;
+    const saved = localStorage.getItem('nm_lang');
+    const prefersZh = (saved ? saved === 'zh' : (navigator.language || '').toLowerCase().startsWith('zh'));
+    if (prefersZh) html.lang = 'zh-CN';
+    document.getElementById('langToggle').onclick = () => {
+      const nextZh = html.lang !== 'zh-CN';
+      html.lang = nextZh ? 'zh-CN' : 'en';
+      localStorage.setItem('nm_lang', nextZh ? 'zh' : 'en');
+    };
+  </script>
+</body>
+</html>
